@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-04T10:58:12.167799+00:00",
+  "commands": [
+    "python3 -m unittest -v test_run.py",
+    "python3 run.py --input sample.csv --output-dir output"
+  ],
+  "python": "3.15.0",
+  "sample_metrics": {
+    "current_revenue": 2855.4,
+    "prior_revenue": 3078.0,
+    "relative_change": -0.07231968810916177,
+    "revenue_change": -222.5999999999999,
+    "segment_reconciliation_error": 0.0
+  },
+  "sample_sha256": "9539d8fc6617ddb42c702528b21bb55eab8dbf84ad071132892412a6bd3d0165",
+  "scope": "Bundled synthetic sample and known-answer tests only; no production or cloud qualification.",
+  "tests": {
+    "failed": 0,
+    "passed": 6,
+    "result": "test_changes_reconcile (test_run.SolutionTests.test_changes_reconcile) ... ok\ntest_docker_build_context_excludes_private_outputs (test_run.SolutionTests.test_docker_build_context_excludes_private_outputs) ... ok\ntest_input_is_not_overwritten (test_run.SolutionTests.test_input_is_not_overwritten) ... ok\ntest_missing_comparison_period_is_rejected (test_run.SolutionTests.test_missing_comparison_period_is_rejected) ... ok\ntest_sample_and_hash_receipts (test_run.SolutionTests.test_sample_and_hash_receipts) ... ok\ntest_user_input_origin_and_hash (test_run.SolutionTests.test_user_input_origin_and_hash) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.042s\n\nOK\n"
+  }
+}
